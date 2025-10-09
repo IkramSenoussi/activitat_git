@@ -1,14 +1,4 @@
-# Compiled files
-*.o
-*.class
-*.pyc
-
-# Images
 images/
 *.jpg
 *.png
 *.gif
-
-# Other
-node_modules/
-.DS_Store
