@@ -1,1 +1,1 @@
-# Activitat Git
+# Activita Git
